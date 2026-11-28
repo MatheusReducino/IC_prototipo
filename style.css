@@ -1,0 +1,150 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+.grid-main {
+    background-color: #b4b4b4;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 1px;
+    border: 1px solid #8b8b8b;
+    height: 100vh;
+    box-sizing: border-box;
+}
+
+.itens {
+    background-color: #000000;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.header {
+    display: flex;
+    justify-content:space-between;
+    padding: 3px
+}
+
+.header p{
+    margin: 0
+}
+
+.container {
+    background-color: #000000;
+    display: grid;
+    grid-template-columns: 75% 1fr;
+    grid-template-rows: 1fr;
+    flex: 1;
+    min-height: 0;
+
+}
+
+.parametros{
+   display: flex;
+   flex-direction:column;
+   justify-content:space-around;
+   height: 100%;
+   min-height: 0;
+}
+
+
+.parametros hr {
+    width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+;
+}
+
+.linhaecg{
+    border-color: #2BFF00;
+}
+.linhasp{
+    border-color: #11CBFF;
+}
+.linhapa{
+    border-color: #FF6961;
+}
+.linhatemp{
+    border-color: #D78BDE;
+}
+
+.alarme{
+    border-color: #a30800 !important;
+    color: #a30800 !important;
+}
+
+.alerta{
+    border-color: #ffb300 !important;
+    color: #ffb300 !important;
+}
+
+.ecg, .spo2, .pa, .temp {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+}
+
+.valores {
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    height: 100%;
+    padding: 0 10px;
+}
+.ecgvalores, .spo2valores, .pavalores, .tempvalores {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.medicao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.valores p{
+    padding: 0;
+    margin: 0;
+}
+
+.spo2canto {
+    color: #11CBFF;
+}
+
+.ecgcanto {
+    color: #2BFF00;
+}
+.pacanto {
+    color: #FF6961;
+}
+.tempcanto {
+    color: #D78BDE;
+}
+
+.panumerico {
+    font-size: 2em;
+    color: #FF6961;
+}
+.tempnumerico {
+    font-size: 2em;
+    color: #D78BDE;
+}
+.spo2numerico {
+    font-size: 2em;
+    color: #11CBFF;
+}
+.ecgnumerico {
+    font-size: 2em;
+    color: #2BFF00;
+}
+
+.unidade {
+    font-size: 1em;
+    color: #757575;
+}
